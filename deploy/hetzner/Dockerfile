@@ -8,7 +8,7 @@
 #   docker build -f deploy/hetzner/Dockerfile -t ghcr.io/adreece/portfolio:dev .
 
 # --- PHP runtime (shared by the build and final stages) --------------------------
-FROM alpine:3.24 AS php
+FROM alpine:3.25 AS php
 
 RUN apk add --no-cache \
         nginx supervisor tini \
