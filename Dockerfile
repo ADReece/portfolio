@@ -2,7 +2,7 @@
 # nginx + PHP-FPM + MariaDB + a queue worker, run by supervisord.
 
 # --- PHP runtime and Composer packages -----------------------------------------
-FROM alpine:3.24 AS app
+FROM alpine:3.25 AS app
 
 RUN apk add --no-cache \
         nginx supervisor mariadb mariadb-client tini \
